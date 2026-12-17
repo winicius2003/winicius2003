@@ -20,14 +20,35 @@ I also enjoy exploring AI agents, local inference and physics.
 
 ## Selected projects
 
-<p align="center">
-<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="assets/project-meta.svg" width="49%" alt="MetaCalculadora 2.0: Sales targets and scenario simulation." /></a>
-<a href="https://github.com/winicius2003/readzio"><img src="assets/project-readzio.svg" width="49%" alt="READZIO: Local-first reading for PDF and EPUB." /></a>
-<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="assets/project-orbita.svg" width="49%" alt="Órbita: A spatial portfolio with custom navigation." /></a>
-<a href="https://github.com/winicius2003/erpacademia"><img src="assets/project-fitcore.svg" width="49%" alt="FitCore: Gym management system prototype." /></a>
-</p>
-
-[MetaCalculadora source](https://github.com/winicius2003/metacalculadora-v2) · [Órbita source](https://github.com/winicius2003/PortfolioWinicius-) · [Original MetaCalculadora](https://github.com/winicius2003/MetaCalculadora)
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-meta.svg" width="420" alt="MetaCalculadora 2.0: Sales targets and scenario simulation" /></a>
+<br/>
+<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="https://img.shields.io/badge/LIVE%20DEMO-C9A374?style=for-the-badge&amp;labelColor=24212C&amp;logo=githubpages&amp;logoColor=E8DFEF" alt="LIVE DEMO" /></a>
+<a href="https://github.com/winicius2003/metacalculadora-v2"><img src="https://img.shields.io/badge/SOURCE%20CODE-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="SOURCE CODE" /></a>
+<br/><sub><a href="https://github.com/winicius2003/MetaCalculadora">Original version</a></sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/winicius2003/readzio"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-readzio.svg" width="420" alt="READZIO: Local-first reading for PDF and EPUB" /></a>
+<br/>
+<a href="https://github.com/winicius2003/readzio"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="VIEW REPOSITORY" /></a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-orbita.svg" width="420" alt="Órbita: A spatial portfolio with custom navigation" /></a>
+<br/>
+<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-BFA7DB?style=for-the-badge&amp;labelColor=24212C&amp;logo=githubpages&amp;logoColor=E8DFEF" alt="OPEN PORTFOLIO" /></a>
+<a href="https://github.com/winicius2003/PortfolioWinicius-"><img src="https://img.shields.io/badge/SOURCE%20CODE-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="SOURCE CODE" /></a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://github.com/winicius2003/erpacademia"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-fitcore.svg" width="420" alt="FitCore: Gym management system prototype" /></a>
+<br/>
+<a href="https://github.com/winicius2003/erpacademia"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="VIEW REPOSITORY" /></a>
+</td>
+</tr>
+</table>
 
 ## Technical focus
 
