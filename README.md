@@ -6,7 +6,12 @@ I work as a software engineer at PagBank, focusing on backend development, finan
 
 My first projects came from problems I encountered at work. I still approach software the same way: understand the problem, build something useful and improve it through testing.
 
-[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/) · [Portfolio source](https://github.com/winicius2003/PortfolioWinicius-)
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/) · [Portfolio](https://winicius2003.github.io/PortfolioWinicius-/) · [Portfolio source](https://github.com/winicius2003/PortfolioWinicius-)
+
+[![Horizonte de Eventos — Play](assets/horizonte.svg)](https://winicius2003.github.io/PortfolioWinicius-/horizonte.html)
+
+[Play Horizonte de Eventos](https://winicius2003.github.io/PortfolioWinicius-/horizonte.html) · [Game source](https://github.com/winicius2003/winicius2003/blob/main/index.html)
+
 
 ## Selected projects
 
