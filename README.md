@@ -1,27 +1,30 @@
 <div align="center">
+<img src="assets/profile-header.svg" width="100%" alt="João Winicius | Software Engineer at PagBank" />
 
-<img src="assets/profile-header.svg" width="100%" alt="João Winicius, Software Engineer at PagBank, Paraíba, Brazil" />
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-WINICIUS2003.GITHUB.IO-9B59E6?style=for-the-badge&labelColor=414141&logo=githubpages&logoColor=white)](https://winicius2003.github.io/PortfolioWinicius-/)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-JO%C3%83O%20WINICIUS-9B59E6?style=for-the-badge&labelColor=414141)](https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/)
-[![Play](https://img.shields.io/badge/PLAY-HORIZONTE%20DE%20EVENTOS-9B59E6?style=for-the-badge&labelColor=414141)](https://winicius2003.github.io/PortfolioWinicius-/horizonte.html)
-[![Curriculum](https://img.shields.io/badge/CV-DOWNLOAD%20PDF-9B59E6?style=for-the-badge&labelColor=414141)](https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/curriculo-joao-winicius.pdf)
+<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://img.shields.io/badge/PORTFOLIO-WINICIUS2003.GITHUB.IO-9B59E6?style=for-the-badge&amp;labelColor=414141&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/"><img src="https://img.shields.io/badge/LINKEDIN-JO%C3%83O%20WINICIUS-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="LinkedIn" /></a>
+<a href="https://winicius2003.github.io/PortfolioWinicius-/horizonte.html"><img src="https://img.shields.io/badge/PLAY-HORIZONTE%20DE%20EVENTOS-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="Play" /></a>
+<a href="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/curriculo-joao-winicius.pdf"><img src="https://img.shields.io/badge/CV-DOWNLOAD%20PDF-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="Curriculum" /></a>
 
 </div>
 
-## About me
+## About
 
-I work on backend services, financial systems and asynchronous integrations at PagBank. I started in sales, moved into data engineering and then software engineering. My first calculator came from a problem I faced at work, and that is still how I approach software.
+I work on backend services, financial systems and asynchronous integrations at PagBank. My first software project came from a problem I faced while selling payment terminals: tracking my sales targets. That led me to data engineering and later to software development.
 
-Outside work, I explore applied AI, local inference and astronomy.
+<img src="assets/trajectory.svg" width="100%" alt="Career path: sales, data engineering and software engineering" />
+
+I also enjoy exploring AI agents, local inference and physics.
 
 ## Selected projects
 
 <p align="center">
-<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="assets/project-meta.svg" width="49%" alt="MetaCalculadora 2.0: sales indicators and scenario simulation with Java and Spring Boot"/></a>
-<a href="https://github.com/winicius2003/readzio"><img src="assets/project-readzio.svg" width="49%" alt="READZIO: local-first PDF and EPUB reader"/></a>
-<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="assets/project-orbita.svg" width="49%" alt="Órbita: interactive spatial portfolio"/></a>
-<a href="https://github.com/winicius2003/erpacademia"><img src="assets/project-fitcore.svg" width="49%" alt="FitCore: gym management system prototype"/></a>
+<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="assets/project-meta.svg" width="49%" alt="MetaCalculadora 2.0: Sales targets and scenario simulation." /></a>
+<a href="https://github.com/winicius2003/readzio"><img src="assets/project-readzio.svg" width="49%" alt="READZIO: Local-first reading for PDF and EPUB." /></a>
+<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="assets/project-orbita.svg" width="49%" alt="Órbita: A spatial portfolio with custom navigation." /></a>
+<a href="https://github.com/winicius2003/erpacademia"><img src="assets/project-fitcore.svg" width="49%" alt="FitCore: Gym management system prototype." /></a>
 </p>
 
 [MetaCalculadora source](https://github.com/winicius2003/metacalculadora-v2) · [Órbita source](https://github.com/winicius2003/PortfolioWinicius-) · [Original MetaCalculadora](https://github.com/winicius2003/MetaCalculadora)
@@ -29,7 +32,7 @@ Outside work, I explore applied AI, local inference and astronomy.
 ## Technical focus
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,kafka,py,ts,js,html,css,git,github,linux&theme=dark&perline=11" alt="Java, Spring, Kafka, Python, TypeScript, JavaScript, HTML, CSS, Git, GitHub and Linux"/>
+<img src="https://skillicons.dev/icons?i=java,spring,kafka,py,ts,js,html,css,git,github,linux&theme=dark&perline=11" alt="Java, Spring, Kafka, Python, TypeScript, JavaScript, HTML, CSS, Git, GitHub and Linux" />
 </p>
 
 **Backend** · <kbd>Java</kbd> <kbd>Spring Boot</kbd> <kbd>REST APIs</kbd> <kbd>SQL</kbd>
@@ -40,15 +43,17 @@ Outside work, I explore applied AI, local inference and astronomy.
 
 **Applied AI** · <kbd>Spring AI</kbd> <kbd>Tool calling</kbd> <kbd>Agent orchestration</kbd> <kbd>Local inference</kbd>
 
-## Horizonte de Eventos
+## Interactive experiment
 
-A small space game built around my public projects. The simulation includes gravitational attraction, collision detection and progressive difficulty.
+<a href="https://winicius2003.github.io/PortfolioWinicius-/horizonte.html"><img src="assets/horizonte.svg" width="100%" alt="Play Horizonte de Eventos, an interactive game based on my public projects" /></a>
 
-[![Play Horizonte de Eventos](assets/horizonte.svg)](https://winicius2003.github.io/PortfolioWinicius-/horizonte.html)
+A Canvas experiment with gravitational attraction, collision detection, adaptive difficulty and public repository discovery.
 
 [Play](https://winicius2003.github.io/PortfolioWinicius-/horizonte.html) · [Source code](https://github.com/winicius2003/winicius2003/blob/main/index.html)
 
 ## GitHub activity
 
-[Contributions and repositories](https://github.com/winicius2003?tab=overview) · [All public projects](https://github.com/winicius2003?tab=repositories)
+<img src="assets/activity.svg" width="100%" alt="Public repository snapshot from December 17, 2026: 8 public repositories, 7 with content, primary languages Java, TypeScript, HTML and Python" />
+
+[Contribution history](https://github.com/winicius2003?tab=overview) · [Public repositories](https://github.com/winicius2003?tab=repositories)
 
