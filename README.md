@@ -1,14 +1,11 @@
-<div align="center">
 <img src="assets/profile-header.svg" width="100%" alt="João Winicius | Software Engineer at PagBank" />
 
-<br/>
-
-<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://img.shields.io/badge/PORTFOLIO-WINICIUS2003.GITHUB.IO-9B59E6?style=for-the-badge&amp;labelColor=414141&amp;logo=githubpages&amp;logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/"><img src="https://img.shields.io/badge/LINKEDIN-JO%C3%83O%20WINICIUS-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="LinkedIn" /></a>
-<a href="https://winicius2003.github.io/PortfolioWinicius-/horizonte.html"><img src="https://img.shields.io/badge/PLAY-HORIZONTE%20DE%20EVENTOS-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="Play" /></a>
-<a href="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/curriculo-joao-winicius.pdf"><img src="https://img.shields.io/badge/CV-DOWNLOAD%20PDF-9B59E6?style=for-the-badge&amp;labelColor=414141" alt="Curriculum" /></a>
-
-</div>
+<p align="center">
+  <a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="assets/link-portfolio.svg" width="144" alt="Open my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/"><img src="assets/link-linkedin.svg" width="144" alt="LinkedIn" /></a>
+  <a href="https://winicius2003.github.io/PortfolioWinicius-/horizonte.html"><img src="assets/link-game.svg" width="144" alt="Play Horizonte de Eventos" /></a>
+  <a href="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/curriculo-joao-winicius.pdf"><img src="assets/link-cv.svg" width="144" alt="Download my CV (PDF)" /></a>
+</p>
 
 ## About
 
@@ -20,35 +17,18 @@ I also enjoy exploring AI agents, local inference and physics.
 
 ## Selected projects
 
-<table>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-meta.svg" width="420" alt="MetaCalculadora 2.0: Sales targets and scenario simulation" /></a>
-<br/>
-<a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="https://img.shields.io/badge/LIVE%20DEMO-C9A374?style=for-the-badge&amp;labelColor=24212C&amp;logo=githubpages&amp;logoColor=E8DFEF" alt="LIVE DEMO" /></a>
-<a href="https://github.com/winicius2003/metacalculadora-v2"><img src="https://img.shields.io/badge/SOURCE%20CODE-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="SOURCE CODE" /></a>
-<br/><sub><a href="https://github.com/winicius2003/MetaCalculadora">Original version</a></sub>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/winicius2003/readzio"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-readzio.svg" width="420" alt="READZIO: Local-first reading for PDF and EPUB" /></a>
-<br/>
-<a href="https://github.com/winicius2003/readzio"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="VIEW REPOSITORY" /></a>
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-orbita.svg" width="420" alt="Órbita: A spatial portfolio with custom navigation" /></a>
-<br/>
-<a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-BFA7DB?style=for-the-badge&amp;labelColor=24212C&amp;logo=githubpages&amp;logoColor=E8DFEF" alt="OPEN PORTFOLIO" /></a>
-<a href="https://github.com/winicius2003/PortfolioWinicius-"><img src="https://img.shields.io/badge/SOURCE%20CODE-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="SOURCE CODE" /></a>
-</td>
-<td width="50%" align="center" valign="top">
-<a href="https://github.com/winicius2003/erpacademia"><img src="https://raw.githubusercontent.com/winicius2003/winicius2003/main/assets/project-fitcore.svg" width="420" alt="FitCore: Gym management system prototype" /></a>
-<br/>
-<a href="https://github.com/winicius2003/erpacademia"><img src="https://img.shields.io/badge/VIEW%20REPOSITORY-302B38?style=for-the-badge&amp;labelColor=24212C&amp;logo=github&amp;logoColor=E8DFEF" alt="VIEW REPOSITORY" /></a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://winicius2003.github.io/metacalculadora-v2/"><img src="assets/project-meta.svg" width="416" alt="Try MetaCalculadora 2.0, a sales target and commission simulator built with Java 21 and Spring Boot" /></a>
+  <a href="https://github.com/winicius2003/readzio"><img src="assets/project-readzio.svg" width="416" alt="View READZIO on GitHub, an offline PDF and EPUB reader built with TypeScript and React Native" /></a>
+  <a href="https://winicius2003.github.io/PortfolioWinicius-/"><img src="assets/project-orbita.svg" width="416" alt="Explore Órbita, my interactive space portfolio built with JavaScript and Canvas" /></a>
+  <a href="https://github.com/winicius2003/erpacademia"><img src="assets/project-fitcore.svg" width="416" alt="View FitCore on GitHub, a gym management prototype built with TypeScript and Next.js" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/winicius2003/metacalculadora-v2"><img src="assets/link-meta-code.svg" width="232" alt="MetaCalculadora 2.0 source code" /></a>
+  <a href="https://github.com/winicius2003/PortfolioWinicius-"><img src="assets/link-orbita-code.svg" width="232" alt="Órbita source code" /></a>
+  <a href="https://github.com/winicius2003/MetaCalculadora"><img src="assets/link-meta-original.svg" width="232" alt="Original MetaCalculadora repository" /></a>
+</p>
 
 ## Technical focus
 

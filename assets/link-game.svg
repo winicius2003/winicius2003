@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="50" viewBox="0 0 144 50" role="img">
+  <title>Play game</title>
+  <rect x="2.5" y="3.5" width="139" height="43" rx="11" fill="#17161f" stroke="#3d384a"/>
+  <g transform="translate(16 13) scale(1)" fill="none" stroke="#c7aff8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M8 5h8q4 0 5 5l1.3 6.2c.7 3.4-2.5 4-4.2 2.2L15.7 16H8.3l-2.4 2.4c-1.7 1.8-4.9 1.2-4.2-2.2L3 10q1-5 5-5Z"/><path d="M6 10.5h4m-2-2v4m7-1h.1m2.4-2h.1"/>
+  </g>
+  <text x="48" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8f5ff">Play game</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="50" viewBox="0 0 144 50" role="img">
+  <title>CV (PDF)</title>
+  <rect x="2.5" y="3.5" width="139" height="43" rx="11" fill="#cbb4fb" stroke="#e3d5ff"/>
+  <g transform="translate(22 13) scale(1)" fill="none" stroke="#251a38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M12 3v12M7 10l5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/>
+  </g>
+  <text x="53" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#21152f">CV (PDF)</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="42" viewBox="0 0 232 42" role="img">
+  <title>Original MetaCalculadora</title>
+  <rect x="2.5" y="3.5" width="227" height="35" rx="9" fill="#17161f" stroke="#3d384a"/>
+  <g transform="translate(16 11) scale(0.83)" fill="none" stroke="#ffdc65" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M3 4v6h6M3.5 9a9 9 0 1 1 .6 7M12 7v5l3.5 2"/>
+  </g>
+  <text x="46" y="25.7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#e1dbe9">Original MetaCalculadora</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="50" viewBox="0 0 144 50" role="img">
+  <title>LinkedIn</title>
+  <rect x="2.5" y="3.5" width="139" height="43" rx="11" fill="#17161f" stroke="#3d384a"/>
+  <g transform="translate(22 13) scale(1)" fill="none" stroke="#c7aff8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="2" y="2" width="20" height="20" rx="3.2" fill="#c7aff8" stroke="none"/>
+    <g stroke="none" fill="#17151e">
+      <circle cx="7" cy="7" r="1.5"/>
+      <path d="M5.65 10h2.7v8h-2.7zm4.6 0h2.6v1.1q.9-1.4 2.6-1.4 3.2 0 3.2 3.7V18h-2.7v-4.25q0-1.7-1.4-1.7-1.6 0-1.6 1.84V18h-2.7z"/>
+    </g>
+  </g>
+  <text x="54" y="30" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#f8f5ff">LinkedIn</text>
+</svg>

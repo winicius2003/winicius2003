@@ -1,1 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="450" height="204" viewBox="0 0 450 204" role="img"><title>READZIO</title><rect x=".5" y=".5" width="449" height="203" rx="5" fill="#101015" stroke="#34303a"/><text x="17" y="23" font-family="Consolas, Liberation Mono, monospace" font-size="10" font-weight="600" fill="#c4b1dc" letter-spacing=".65">02 / PRODUCT ENGINEERING</text><rect x="280" y="27" width="108" height="85" rx="7" fill="#191722" stroke="#4d425e"/><path d="M291 40q21-8 43 2v50q-22-8-43-2zM334 42q22-10 43-2v50q-21-6-43 2z" fill="#292337" stroke="#c4b1dc" stroke-width="1.2"/><path d="M300 52h24m-24 10h24m-24 10h21m20-20h27m-27 10h23m-23 10h25" stroke="#9284a8" stroke-width="1.4"/><text x="17" y="61" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#f3edf2" >READZIO</text><path d="M18 115h414" stroke="#342f3b"/><text x="18" y="139" font-family="system-ui, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#c2bac9" >Local-first reading for PDF and EPUB.</text><text x="18" y="172" font-family="Consolas, Liberation Mono, monospace" font-size="11" font-weight="500" fill="#c4b1dc" >TypeScript · React Native</text><path d="M408 164h20m-7-7 7 7-7 7" fill="none" stroke="#c4b1dc" stroke-width="1.5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="416" height="220" viewBox="0 0 416 220" role="img" aria-labelledby="title description" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+  <title id="title">READZIO</title>
+  <desc id="description">Keep PDFs and EPUBs on your device and pick up where you left off. TypeScript and React Native. View code.</desc>
+  <defs>
+    <rect id="frame" x="4.5" y="4.5" width="407" height="211" rx="17"/>
+    <clipPath id="bounds"><use href="#frame"/></clipPath>
+    <radialGradient id="sky" cx="86%" cy="16%" r="61%">
+      <stop stop-color="#ffb285" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#ffb285" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#ffb285" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#ffb285" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#ffb285" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fade" x2=".12" y2="1">
+      <stop offset=".61" stop-color="white"/><stop offset=".83" stop-color="black"/>
+    </linearGradient>
+    <mask id="horizon" maskUnits="userSpaceOnUse" x="247" y="-30" width="200" height="165">
+      <rect x="247" y="-30" width="200" height="165" fill="url(#fade)"/>
+    </mask>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        .moon { animation: orbit 18s linear -7s infinite }
+        @keyframes orbit { to { transform: rotate(360deg) } }
+      }
+    </style>
+  </defs>
+  <use href="#frame" fill="#111118" stroke="#36343f"/>
+  <use href="#frame" fill="url(#sky)"/>
+  <path d="M210 5h184" stroke="url(#edge)" stroke-width="1.6"/>
+  <g clip-path="url(#bounds)">
+    <g mask="url(#horizon)">
+      <g transform="translate(350 57) rotate(-25)" fill="#ffb285">
+        <g fill="none" stroke="#ffb285" stroke-width=".85">
+          <ellipse rx="86" ry="41" opacity=".17"/>
+          <ellipse rx="72" ry="34" opacity=".46"/>
+        </g>
+        <g transform="scale(1 .47674)">
+          <g class="moon"><circle cx="86" r="2.2" transform="scale(1 2.09756)"/></g>
+        </g>
+        <circle cx="-72" r="3.25"/>
+        <circle cx="72" r="2"/>
+      </g>
+    </g>
+    <g fill="#ffb285">
+      <path d="M287 28l1.2 4 4 1.2-4 1.2-1.2 4-1.2-4-4-1.2 4-1.2z"/>
+      <path d="M389 97l.9 3.1 3.1.9-3.1.9-.9 3.1-.9-3.1-3.1-.9 3.1-.9z" opacity=".85"/>
+      <circle cx="312" cy="19" r="1.2"/><circle cx="394" cy="64" r="1.3"/>
+      <circle cx="269" cy="43" r=".8"/><circle cx="369" cy="113" r=".9"/>
+      <circle cx="324" cy="99" r=".9"/><circle cx="387" cy="127" r=".9"/>
+    </g>
+    <g transform="translate(320 27)">
+      <linearGradient id="tile" x2=".35" y2="1">
+        <stop stop-color="#fff4e6"/><stop offset="1" stop-color="#ffcca2"/>
+      </linearGradient>
+      <rect x="1" y="2" width="58" height="58" rx="17" fill="#a86247"/>
+      <rect x="1" y=".5" width="58" height="57" rx="17" fill="url(#tile)" stroke="#ffe2c2"/>
+      <path fill="#603221" d="M7 33h2c.4 2 1.4 3 4 3 6 0 13 2 17 6 5-4 11-6 17-6 2.5 0 3.6-1 4-3h2v4c0 3-2 4-4 4-6 0-12-.3-17 3.9-1.2 1.2-2.8 1.2-4 0C23 40.7 17 41 11 41c-2.1 0-4-1.3-4-4z"/>
+      <path fill="#d86635" d="M11 13q9 2 9 7v15l-8-1q-1 0-1-2z"/>
+      <path fill="#a38951" d="M21 20q1-5 8-5v24q-4-2.8-8-3.5z"/>
+      <path fill="#e9a669" d="M30.5 12q2-4 9-4v27q-5 1.5-9 4z"/>
+      <path fill="#543020" d="M41 20q1-4 8-5v17q0 2-2 2l-6 1z"/>
+    </g>
+  </g>
+  <text x="27" y="39" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-weight="bold" font-size="12" letter-spacing="1.35" fill="#ffb285">02 / MOBILE READER</text>
+  <text x="26" y="76" font-size="28" font-weight="700" letter-spacing="-.8" fill="#fcf9ff">READZIO</text>
+  <g fill="#d1ceda" font-size="16">
+    <text x="27" y="114">Keep PDFs and EPUBs on your device</text>
+    <text x="27" y="136">and pick up where you left off.</text>
+  </g>
+  <g transform="translate(27 166)" text-anchor="middle" font-size="13" font-weight="600" fill="#ffb285">
+    <rect x="0" width="88" height="28" rx="8" fill="#ffb285" fill-opacity=".075" stroke="#ffb285" stroke-opacity=".26"/>
+    <text x="44" y="19">TypeScript</text>
+    <rect x="96" width="104" height="28" rx="8" fill="#ffb285" fill-opacity=".075" stroke="#ffb285" stroke-opacity=".26"/>
+    <text x="148" y="19">React Native</text>
+  </g>
+  <g transform="translate(266 160)">
+    <rect width="122" height="39" rx="11" fill="#ffb285"/>
+    <text x="49" y="25" text-anchor="middle" font-size="15" font-weight="bold" fill="#17141c">View code</text>
+    <path d="M93 25l11-11m-10 0h10v10" fill="none" stroke="#17141c" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
